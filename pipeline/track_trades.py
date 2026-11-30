@@ -313,7 +313,10 @@ def main():
         "source": {"live": group_stats([i for i in scored if not i["reconstructed"]]),
                    "reconstructed": group_stats([i for i in scored if i["reconstructed"]])},
     }
-    curve = follow_every_idea([i for i in scored if i["status"] != "pending"], spy)
+    live = [i for i in scored if i["status"] != "pending"]
+    curve = follow_every_idea(live, spy)
+    # Same curve for each conviction level alone (1 low .. 3 high), for the Scorecard's toggle.
+    curves = {str(c): follow_every_idea([i for i in live if i["conviction"] == c], spy) for c in (1, 2, 3)}
     for i in ideas:
         for k in ("sig", "published_dt", "exit_dt", "_timeline"):
             i.pop(k, None)
@@ -326,6 +329,7 @@ def main():
         "summary": group_stats(scored),
         "by": by,
         "curve": curve,
+        "curves_by_conviction": curves,
         "ideas": ideas,
         "unscored": sorted(unscored.values(), key=lambda u: u["first_seen"], reverse=True),
         "no_data": sum(1 for i in ideas if i["status"] == "no_data"),

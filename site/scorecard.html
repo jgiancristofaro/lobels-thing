@@ -86,7 +86,8 @@ section{padding-top:30px}
 .legend i.dash{border-top-style:dashed}
 .chartbox{position:relative}
 .ctl{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin-bottom:8px}
-.ctl .legend{margin-bottom:0}
+.legend{margin-bottom:4px}
+.vs{font-size:13px;font-weight:600;min-height:20px;margin-bottom:4px}
 .tabs.ranges{margin-bottom:0}
 .tabs.ranges button{padding:4px 10px;font-size:12.5px;min-width:40px}
 .rangenote{font-size:12px;color:var(--muted);margin-top:2px;min-height:18px}
@@ -207,8 +208,12 @@ function table(title, rows) {
 }
 const B = T.by || {};
 const RANGES = [["5D"], ["1M", 1], ["3M", 3], ["6M", 6], ["YTD"], ["1Y", 12]];
-let range = "1Y";
-try { const saved = localStorage.getItem("scorecardRange"); if (RANGES.some(([k]) => k === saved)) range = saved; } catch (e) {}
+const CONVS = [["all", "All", "Every idea"], ["3", "High", "High-conviction ideas"], ["2", "Medium", "Medium-conviction ideas"], ["1", "Low", "Low-conviction ideas"]];
+let range = "1Y", conv = "all";
+try {
+  const saved = localStorage.getItem("scorecardRange"); if (RANGES.some(([k]) => k === saved)) range = saved;
+  const sc = localStorage.getItem("scorecardConv"); if (CONVS.some(([k]) => k === sc)) conv = sc;
+} catch (e) {}
 
 $("#app").innerHTML = `
 <div class="hero">
@@ -220,10 +225,12 @@ $("#app").innerHTML = `
 <div class="tiles">${tiles.map(t => `<div class="tile"><div class="eyebrow">${t.k}</div><div class="v num ${t.c || ""}">${t.v}</div><div class="s">${t.s}</div></div>`).join("")}</div>
 
 <section id="curve">
-  <div class="sh"><h2>Follow every idea</h2><p>An equal-weight portfolio of every idea while it's open, against the S&amp;P over the same dates. Both start at 100 at the beginning of the range you pick.</p></div>
+  <div class="sh"><h2>Follow every idea</h2><p>An equal-weight portfolio of every idea while it's open, against the S&amp;P over the same dates. Both start at 100 at the beginning of the range you pick. Pick a conviction level to see just those ideas.</p></div>
   <div class="panel">
-    <div class="ctl"><div class="legend"><span><i style="--c:var(--accent)"></i>Every idea, equal weight</span><span><i class="dash" style="--c:var(--ink2)"></i>S&amp;P 500 (SPY)</span></div>
+    <div class="ctl"><div class="tabs ranges" id="convs" role="group" aria-label="Conviction level">${CONVS.map(([k, l]) => `<button data-c="${k}" aria-pressed="${k === conv}">${l}</button>`).join("")}</div>
     <div class="tabs ranges" id="ranges" role="group" aria-label="Chart range">${RANGES.map(([k]) => `<button data-r="${k}" aria-pressed="${k === range}">${k}</button>`).join("")}</div></div>
+    <div class="legend"><span><i style="--c:var(--accent)"></i><span id="convlabel">Every idea, equal weight</span></span><span><i class="dash" style="--c:var(--ink2)"></i>S&amp;P 500 (SPY)</span></div>
+    <div class="vs" id="vs"></div>
     <div class="chartbox"><svg class="curve" id="curveSvg" role="img" aria-label="Equity curve of following every idea versus the S&P 500"></svg><div class="tip" id="tip" hidden></div></div>
     <div class="rangenote" id="rangenote"></div>
   </div>
@@ -317,8 +324,14 @@ renderList();
 // ---------- equity curve ----------
 function drawCurve() {
   const svg = $("#curveSvg"), tip = $("#tip");
-  const all = (T.curve || []).filter(p => p[1] != null);
-  if (all.length < 2) { svg.outerHTML = `<p class="muted">Not enough history yet.</p>`; return; }
+  const c = CONVS.find(([k]) => k === conv);
+  $("#convlabel").textContent = c[2] + ", equal weight";
+  const src = conv === "all" ? T.curve : (T.curves_by_conviction || {})[conv];
+  const all = (src || []).filter(p => p[1] != null);
+  if (all.length < 2) {
+    svg.innerHTML = `<text x="12" y="40" font-size="13" fill="var(--muted)">Not enough ${c[1].toLowerCase()}-conviction history yet.</text>`;
+    $("#rangenote").textContent = ""; $("#vs").textContent = ""; return;
+  }
   // Start index for the chosen range: the last point on or before the cutoff date, so the
   // range's first move is included. Ranges longer than the history show all of it.
   let from = 0;
@@ -333,6 +346,10 @@ function drawCurve() {
   $("#rangenote").textContent = clipped ? `Tracking began ${fmtDate(all[0][0])}, so ${range} shows everything so far.` : "";
   const b1 = all[from][1], b2 = all[from][2];
   const pts = all.slice(from).map(p => [p[0], 100 * p[1] / b1, p[2] == null || b2 == null ? null : 100 * p[2] / b2]);
+  const end = pts[pts.length - 1], edge = end[2] == null ? null : end[1] - end[2];
+  const vs = $("#vs");
+  vs.className = "vs " + (edge == null || Math.abs(edge) < 0.05 ? "muted" : cls(edge));
+  vs.textContent = edge == null ? "" : `${range}: ${pct(end[1] - 100)} vs ${pct(end[2] - 100)} (${Math.abs(edge) < 0.05 ? "even" : (edge > 0 ? "ahead " : "behind ") + Math.abs(edge).toFixed(1) + " pts"})`;
   const W = svg.clientWidth || 640, H = 260, L = 8, R = 62, Tp = 10, Bm = 24;
   const ys = pts.flatMap(p => [p[1], p[2]]).filter(v => v != null);
   let y0 = Math.min(...ys), y1 = Math.max(...ys); const padY = (y1 - y0) * 0.08 || 1; y0 -= padY; y1 += padY;
@@ -380,6 +397,14 @@ $("#ranges").addEventListener("click", e => {
   range = b.dataset.r;
   try { localStorage.setItem("scorecardRange", range); } catch (err) {}
   $("#ranges").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  $("#tip").hidden = true;
+  drawCurve();
+});
+$("#convs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  conv = b.dataset.c;
+  try { localStorage.setItem("scorecardConv", conv); } catch (err) {}
+  $("#convs").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
   $("#tip").hidden = true;
   drawCurve();
 });

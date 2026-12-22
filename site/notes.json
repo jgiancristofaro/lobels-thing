@@ -1,271 +1,326 @@
 {
-  "headline": "Gold and silver cracked while copper ripped — the melt-up finally went cyclical, but the front end is still tightening and someone is quietly paying up for the tail.",
+  "headline": "Leadership changed hands again overnight — Asia semis cracked while power, comms and defense took the baton, and a +9% week in crude relit breakevens into a front end that is still tightening.",
   "summary": [
-    "The composition of the rally changed today. Yesterday the story was a stalling dollar; today it's the metals split. Copper +2.0% to 5.4885 with acceleration z=+1.61, while gold -1.5% to 3,623 and silver -1.9% — copper/gold +3.5% on the day, +6.8% on the week, turning up, and oil/gold +2.0%. That is cyclical demand, not debasement. Equities confirmed with unusual force: SPX +0.7% to 7,349 with acceleration z=+2.73, NDX +11.5% on the month (z=1.71), Nikkei +1.3% (acc z=+2.61), TSX +0.5% (acc z=+2.65), Bovespa +1.4% (acc z=+2.54), KOSPI +1.1% (acc z=+2.11). Credit let it happen: HY OAS -6bp to 365, BBB -3bp, IG -2bp to 97, CCC -5bp, BKLN at the 100th percentile. Risk regime improved to -13 from -15.",
-    "The dollar stress point from yesterday actually released. USD/MXN -0.8% to 19.951 after a +4.5% month at the 95th percentile; USD/KRW -0.6%, USD/CAD -0.4%, AUD/USD +0.4%, EUR/USD +0.2%, DXY -0.1% to 106.2. That is the single most important change on the screen, because the dollar-denominated EM complex has been carrying a pure FX discount — KOSPI +7.0% on the month against EWY +3.7%, TAIEX against EWT -2.4%, DAX against EWG -4.1%. If DXY keeps leaking, those gaps close mechanically. Brazil is already there: USD/BRL -4.3% on the month with acceleration z=-4.25 and EWZ acceleration z=+2.50.",
-    "What has not improved is the plumbing and the price of money. SOFR 4.18% (+28bp on the month, z=0.95), effective fed funds 4.14% (+26bp), the 3-month bill 4.42% at the 100th percentile, reverse repo drained to $0.30bn. 2s10s is 16bp — the 3rd percentile of the year, -13bp on the month — with the 30-year at 5.37%, the 10-year real yield 2.84% at the 91st percentile and the 30-year mortgage at 7.15%. Inflation composite is +37 with core CPI and core PCE both at the 100th percentile, and breakevens are turning back up: 10-year BE +7bp on the week with acceleration z=+0.99, gasoline acceleration z=+1.20, DBC acceleration z=+1.52, soybeans +6.1% on the month. Nothing in this gives the Fed a reason to ease into the melt-up.",
-    "Two tells say don't chase. First, crypto: BTC -3.3% to 44,871 over the weekend, -26.6% on the month and the 3rd percentile of 52 weeks, ETH -3.9%, SOL -3.2% — the marginal speculative dollar is still being withdrawn even as the S&P accelerates. COIN and MSTR last printed Friday at +0.9% and +0.6% and have not marked that down. Second, the options market: VIX 17.0 and -52.6% on the month, VIX/VIX3M at 0.8547 (z=-3.12), yet SKEW is 150.7, +2.2% today with acceleration z=+1.49. Protection is the cheapest asset on the screen and the tail is being bought into it. Underneath, breadth is still rotten where rates bite — KRE -13.2% on the month with KRE/SPY at the 0th percentile, ITB -8.8%, DHI at the 0th percentile, IYT/SPY acceleration -2.69, RSP/SPY acceleration -1.97. Own the cyclical turn and the narrow real leadership; fund it in the complexes 5.37% long rates have already broken."
+    "Yesterday the story was the metals split and a releasing dollar. Today the split is inside the rally itself. Asia tech reversed hard: KOSPI -2.2%, TAIEX -2.2%, Nikkei -0.7%, ASML -1.8%, AMD -1.5%, MU -0.8%, SMH -0.7% and SMH/SPY -1.3% on the day after a +19.7% month in SOXX. That complex is still 11.6% below its 200-day and at the 29th percentile on a relative basis — a one-month squeeze inside a three-month downtrend (SMH rel. S&P -17.4% over 3m). What took over is higher quality: XLC +1.4% today, +15.6% on the month with acceleration z=+3.23 and 4.2% above its 200-day; META +28.9% on the month; GOOGL +2.7%; AVGO +2.4% and +31.6% on the month; CIBR +29.1% on the month at the 100th percentile with z=3.95. The AI-power trade went vertical — VST +6.5% in a day and +29.2% on the month, CEG +2.6% (+19.1% on the week), GRID +10.3%, NLR +9.6%, URA +13.0%. Same theme, different plumbing: the market is paying for electrons and software, not for chips.",
+    "The inflation leg is the genuinely new risk. WTI +1.2% to 82.96 and +9.0% on the week, RBOB +8.3% on the week with acceleration z=+1.26, oil/gold +2.2% today and +13.2% on the week. Breakevens followed: 10-year BE +7bp on the week with acceleration z=+0.99, 5-year BE +6bp. That lands on a front end that has not loosened a millimeter — SOFR 4.18% (+28bp on the month), effective fed funds 4.14% (+26bp), the 3-month bill 4.42% at the 100th percentile, reverse repo drained to $0.3bn, 2s10s at 16bp in the 3rd percentile of the year. The 30-year is 5.37% and the 10-year real yield 2.84% at the 91st percentile; mortgages 7.15%. Core CPI and core PCE both sit at the 100th percentile and the inflation composite is +37. Precious metals keep telling you this is reflation, not debasement: gold -0.9% to 3,602 at the 5th percentile, silver -1.8% at the 2nd, copper/gold +1.4% and turning up.",
+    "Underneath the index, the rate-sensitive and consumer complexes are deteriorating faster, not slower. TGT -4.6%, HD -1.4%, COST -1.0%, XRT -1.3% with XRT/SPY -1.9% on the day, -7.8% on the month and acceleration z=-2.64. Housing is worse: ITB -1.2% and -8.4% on the month, DHI -1.8% at the 0th percentile, housing starts -7.1% and permits -8.2% (z=-1.45). Banks stay broken — KRE -10.5% on the month, KRE/SPY at the 0th percentile of 52 weeks. Breadth is the tell: RSP/SPY -0.3% with acceleration z=-3.10 and IWM/SPY -2.1% on the week while SPY accelerates at z=+2.71. This is a narrowing tape, not a broadening one.",
+    "What's still supportive: credit refuses to confirm any of it. HY OAS -6bp to 365, BBB -3bp, IG -2bp to 97, CCC -5bp, HYG/IEF +1.7% on the week with acceleration z=+1.33, BKLN at the 100th percentile. Net liquidity is turning up (+0.8% on the month), claims are 181k at the 0th percentile and UMich jumped 7.3%. The dollar keeps leaking at the edges — USD/MXN -0.5%, USD/CAD -0.4%, USD/CHF -0.4%, AUD +0.5%, CEW +0.3% — which keeps the EM and Europe catch-up trades alive (DAX +0.6%, CAC +0.6%, FTSE at the 82nd percentile, all turning up; EWZ +9.1% on the month with USD/BRL -4.5%). But the options market is no longer agreeing: VIX +4.1% to 17.7 after a -50.7% month, VIX/VIX3M at 0.855 (z=-3.12) and SKEW 150.7 with acceleration z=+1.49. Convexity is the cheapest thing on the screen and somebody keeps buying it. Own the new leadership, fund it in the consumer and the chip squeeze, and stop paying up for duration."
   ],
   "good": [
     {
-      "text": "Copper +2.0% with acceleration z=+1.61 and copper/gold +3.5% on the day, +6.8% on the week and turning up — the cleanest growth signal on the board, and it came with oil/gold +2.0% rather than a defensive bid.",
-      "ids": [
-        "COPPER",
-        "CU_AU",
-        "OIL_AU",
-        "XME"
-      ]
-    },
-    {
-      "text": "The EM FX valve opened: USD/MXN -0.8% off its 95th-percentile high, USD/KRW -0.6%, USD/CAD -0.4%, AUD/USD +0.4%, DXY -0.1%. Dollar composite is still -62, but the marginal move is now against the dollar.",
-      "ids": [
-        "USDMXN",
-        "USDKRW",
-        "USDCAD",
-        "AUDUSD",
-        "DXY"
-      ]
-    },
-    {
-      "text": "Credit keeps repairing: HY OAS -6bp to 365, BBB -3bp, IG -2bp to 97, CCC -5bp (-31bp on the week), HYG +0.3%, BKLN at the 100th percentile. Spreads are not validating the equity wobble.",
+      "text": "Credit still refuses to crack: HY OAS -6bp to 365, BBB -3bp, IG -2bp to 97, CCC -5bp, HYG/IEF +1.7% on the week with acceleration z=+1.33 and BKLN at the 100th percentile of 52 weeks.",
       "ids": [
         "HYOAS",
-        "CCCOAS",
         "BBBOAS",
-        "HYG",
+        "IGOAS",
+        "CCCOAS",
+        "HYG_IEF",
         "BKLN"
       ]
     },
     {
-      "text": "Global acceleration is broad and synchronised: Nikkei +1.3% (acc z=+2.61, +8.5% on the month), TSX +0.5% (acc z=+2.65), Bovespa +1.4% (acc z=+2.54), KOSPI +1.1%, ASX +1.2%, with SPX acceleration z=+2.73.",
+      "text": "New leadership is better quality than the one it replaced: XLC +15.6% on the month (acc z=+3.23) and 4.2% above its 200-day, CIBR +29.1% at the 100th percentile, META +28.9%, AVGO +31.6% — all above trend, unlike SMH which is still 11.6% below its 200-day.",
       "ids": [
-        "N225",
-        "GSPTSE",
-        "BVSP",
-        "KS11",
-        "AXJO",
-        "SPX"
-      ]
-    },
-    {
-      "text": "Real leadership is still real: cybersecurity +4.3% on the day and +21.2% on the month at the 100th percentile (z=2.83), software +3.2%/+7.7% and up-trending, XLC +2.6%/+8.0%, PLTR +4.9%, TSLA +4.6%, META +15.7% on the month.",
-      "ids": [
-        "CIBR",
-        "IGV",
         "XLC",
-        "PLTR",
-        "TSLA",
-        "META"
+        "CIBR",
+        "META",
+        "AVGO",
+        "SMH"
       ]
     },
     {
-      "text": "Macro backdrop is not breaking: initial claims 181k at the 0th percentile of 52 weeks, unemployment 4.0%, net liquidity $5.89tn and turning up, MOVE -18.2% on the month.",
+      "text": "The AI-power capex complex went vertical: VST +6.5% in a session and +29.2% on the month, CEG +19.1% on the week, GRID +10.3%, NLR +9.6%, uranium +13.0%.",
+      "ids": [
+        "VST",
+        "CEG",
+        "GRID",
+        "NLR",
+        "URANIUM"
+      ]
+    },
+    {
+      "text": "Dollar pressure keeps bleeding off: USD/MXN -0.5%, USD/CAD -0.4%, USD/CHF -0.4%, AUD +0.5%, EUR +0.2%, CEW +0.3% with acceleration z=+1.27 — the mechanical FX discount on EM equity is still closing.",
+      "ids": [
+        "USDMXN",
+        "USDCAD",
+        "USDCHF",
+        "AUDUSD",
+        "CEW",
+        "EWZ"
+      ]
+    },
+    {
+      "text": "Europe is broadening quietly while Asia reverses: DAX +0.6%, CAC +0.6%, FTSE +0.3% at the 82nd percentile, Euro Stoxx +3.9% on the month, all four in turning_up states.",
+      "ids": [
+        "GDAXI",
+        "FCHI",
+        "FTSE",
+        "STOXX50E"
+      ]
+    },
+    {
+      "text": "Labor and liquidity are not the problem: initial claims 181k, -10.4% on the month at the 0th percentile, net liquidity +0.8% on the month and turning up, UMich sentiment +7.3%.",
       "ids": [
         "ICSA",
-        "UNRATE",
         "NETLIQ",
-        "MOVE"
+        "UMCSENT"
       ]
     }
   ],
   "bad": [
     {
-      "text": "Bitcoin -3.3% to 44,871 over the weekend, -26.6% on the month and the 3rd percentile of the year; ETH -3.9%, SOL -3.2%, MSTR -34.5% on the month. The accelerating index and the collapsing speculative asset cannot both be right about liquidity.",
+      "text": "Crude's +9.0% week is re-lighting the inflation leg: RBOB +8.3% with acceleration z=+1.26, oil/gold +13.2% on the week, 10-year breakevens +7bp with acceleration z=+0.99 — accelerating in exactly the wrong direction.",
       "ids": [
-        "BTC",
-        "ETH",
-        "SOL",
-        "MSTR",
-        "IBIT"
+        "WTI",
+        "GASOLINE",
+        "OIL_AU",
+        "T10YIE",
+        "T5YIE"
       ]
     },
     {
-      "text": "Funding is tightening while equities melt up: SOFR 4.18% (+28bp on the month, z=0.95), fed funds 4.14%, the 3-month bill 4.42% at the 100th percentile, reverse repo emptied to $0.30bn. That is a faster tightening, not a slower one.",
+      "text": "The price of money keeps rising into the melt-up: SOFR 4.18% (+28bp 1m), fed funds effective 4.14% (+26bp), 3-month bill 4.42% at the 100th percentile, RRP drained to $0.3bn, 2s10s 16bp at the 3rd percentile.",
       "ids": [
         "SOFR",
         "DFF",
         "DGS3MO",
-        "RRPONTSYD"
+        "RRPONTSYD",
+        "T10Y2Y"
       ]
     },
     {
-      "text": "Inflation is re-accelerating at the margin: 10-year breakevens +7bp on the week with acceleration z=+0.99, 5-year +6bp, gasoline acceleration z=+1.20, DBC acceleration z=+1.52, core PCE and core CPI both at the 100th percentile. Inflation composite +37.",
+      "text": "Asia semis reversed hard overnight — KOSPI -2.2%, TAIEX -2.2%, Nikkei -0.7%, ASML -1.8%, AMD -1.5% — and SMH/SPY is -1.3% on the day while still sitting 11.3% below its 200-day.",
       "ids": [
-        "T10YIE",
-        "T5YIE",
-        "GASOLINE",
-        "DBC",
-        "COREPCE",
-        "CORECPI"
+        "KS11",
+        "TWII",
+        "N225",
+        "ASML",
+        "AMD",
+        "SMH_SPY"
       ]
     },
     {
-      "text": "The curve is strangling the banks: 2s10s 16bp at the 3rd percentile and -13bp on the month, 30-year 5.37%, 10-year real yield 2.84% at the 91st percentile. KRE -13.2% on the month with KRE/SPY at the 0th percentile, KBE -11.4%.",
+      "text": "The consumer is cracking in real time: TGT -4.6%, HD -1.4%, COST -1.0%, XRT/SPY -1.9% today, -7.8% on the month with acceleration z=-2.64; WMT -4.7% on the month.",
       "ids": [
-        "T10Y2Y",
-        "DGS30",
-        "DFII10",
-        "KRE",
+        "TGT",
+        "HD",
+        "COST",
+        "XRT_SPY",
+        "WMT"
+      ]
+    },
+    {
+      "text": "Breadth is deteriorating as the index accelerates: RSP/SPY acceleration z=-3.10, IWM/SPY -2.1% on the week, KRE/SPY at the 0th percentile, XHB/SPY acc z=-2.41, IYT/SPY acc z=-2.87.",
+      "ids": [
+        "RSP_SPY",
+        "IWM_SPY",
         "KRE_SPY",
-        "KBE"
+        "XHB_SPY",
+        "IYT_SPY"
       ]
     },
     {
-      "text": "SKEW 150.7, +2.2% today with acceleration z=+1.49, while VIX is 17.0 (-52.6% on the month) and VIX/VIX3M sits at z=-3.12. Someone is paying up for crash protection into the cheapest realised-vol tape of the year.",
+      "text": "Vol stopped cooperating: VIX +4.1% to 17.7 off a -50.7% month, VIX/VIX3M 0.855 (z=-3.12) and SKEW 150.7 with acceleration z=+1.49 — the tail is being bought while spot vol is near the 19th percentile.",
       "ids": [
-        "SKEW",
         "VIX",
         "VIXTS",
+        "SKEW",
         "VIX3M"
-      ]
-    },
-    {
-      "text": "Housing and transports keep abstaining: 30-year mortgage 7.15%, permits -8.2% (z=-1.45), starts -7.1%, ITB -8.8% on the month, DHI at the 0th percentile, IYT/SPY acceleration -2.69, RSP/SPY acceleration -1.97.",
-      "ids": [
-        "MORTGAGE30US",
-        "PERMIT",
-        "HOUST",
-        "ITB",
-        "DHI",
-        "IYT_SPY",
-        "RSP_SPY"
       ]
     }
   ],
   "trades": [
     {
-      "dir": "PAIR",
-      "name": "Software over semis",
-      "line": "Long IGV vs short SMH: software leads, semis roll over",
+      "dir": "LONG",
+      "name": "Own the electrons, not the chips",
+      "line": "Long VST/CEG: AI capex is being paid for in power, not silicon",
       "conviction": 3,
-      "expr": "Long IGV, short an equal dollar of SMH. Add CIBR in place of a third of the IGV leg for the momentum kicker.",
-      "thesis": "The AI trade has rotated from silicon to software and security. IGV/SMH is +5.2% on the month and +21.9% on the quarter and tagged 'up'; SMH is rolling over with 3-month relative strength -14.3% and sits 10.7% below its 200-day, while IGV is 8.9% above and CIBR is +21.2% on the month at the 100th percentile.",
-      "trigger": "IGV +3.2% Friday and +7.6% on the week with acceleration z=+1.46; CIBR +4.3% with z=2.83. Meanwhile MU -6.2% in a day despite being +14.3% on the month, and SMH/SPY fell 1.0%.",
-      "stop": "IGV/SMH back below its 200-day proxy — i.e. the ratio giving back the +5.2% monthly gain, or SMH relative strength turning positive with NVDA reclaiming its 200-day (currently -28.8%).",
-      "target": "Another 8-10% of relative outperformance, taking IGV/SMH toward the top of its 52-week range.",
-      "horizon": "6 weeks",
+      "expr": "Long VST and CEG equal-weight; roll into 1-3 month call spreads if you want convexity given the move already made.",
+      "thesis": "The AI trade has rotated from semiconductor units to the power and grid chokepoint. Independent power producers have pricing power against a 100th-percentile data-center demand curve, and unlike SMH they are above trend rather than mean-reverting into a 3-month downtrend.",
+      "trigger": "VST +6.5% today and +29.2% on the month with acceleration z=+3.01; CEG +2.6% today and +19.1% on the week; GRID +10.3% and NLR +9.6% on the month — while SMH fell 0.7% and SOXX 0.8%.",
+      "stop": "VST losing its 200-day (currently only 1.0% above) or the pair down 10% — that would say the power bid was just a momentum squeeze.",
+      "target": "+15% over the next month; VST through the upper half of its 52-week range.",
+      "horizon": "4-6 weeks",
       "ids": [
-        "IGV",
-        "SMH",
-        "IGV_SMH",
-        "CIBR",
-        "MU",
-        "NVDA",
-        "SMH_SPY"
+        "VST",
+        "CEG",
+        "GRID",
+        "NLR",
+        "XLU"
       ],
       "legs": [
         {
-          "id": "IGV",
+          "id": "VST",
           "side": "long",
           "weight": 1.0
         },
         {
-          "id": "SMH",
-          "side": "short",
-          "weight": 1.0
-        }
-      ],
-      "horizon_days": 42,
-      "stop_pct": -6.0,
-      "target_pct": 10.0
-    },
-    {
-      "dir": "PAIR",
-      "name": "Copper over gold",
-      "line": "Long COPX/COPPER vs short GDX: cyclical metal, not the hedge",
-      "conviction": 2,
-      "expr": "Long COPX (or front copper futures) against short GDX, equal dollars. Size the miner leg smaller than the metal if tracking error matters.",
-      "thesis": "Today's metals split is the regime tell. Copper is bid on industrial demand while gold and silver are being sold out of a defensive hedge that no longer pays — gold is 15.8% below its 200-day and in the 6th percentile of 52 weeks. Copper miners are 23.2% below their 200-day with acceleration z=+1.56: maximum torque to a copper re-rating.",
-      "trigger": "Copper +2.0% to 5.4885 with acceleration z=+1.61 and +4.8% on the week; gold -1.5%, silver -1.9%; copper/gold +3.5% on the day and turning up.",
-      "stop": "Copper back below 5.20 (giving up the week's +4.8%) or copper/gold rolling back over — that means today was a squeeze, not a cycle.",
-      "target": "15% on the pair as COPX closes part of its 23% gap to the 200-day while gold miners lag.",
-      "horizon": "8 weeks",
-      "ids": [
-        "COPPER",
-        "COPX",
-        "GDX",
-        "GOLD",
-        "SILVER",
-        "CU_AU",
-        "FCX",
-        "XME"
-      ],
-      "legs": [
-        {
-          "id": "COPX",
+          "id": "CEG",
           "side": "long",
           "weight": 1.0
-        },
-        {
-          "id": "GDX",
-          "side": "short",
-          "weight": 1.0
         }
       ],
-      "horizon_days": 56,
-      "stop_pct": -9.0,
+      "horizon_days": 35,
+      "stop_pct": -10.0,
       "target_pct": 15.0
     },
     {
       "dir": "PAIR",
-      "name": "Breakevens over duration",
-      "line": "Long DBC vs short TLT: inflation re-accelerating, curve says no cuts",
+      "name": "Short the consumer against the index",
+      "line": "Short XRT vs long SPY: retail is breaking under 7.15% mortgages",
       "conviction": 2,
-      "expr": "Long DBC against short TLT, equal dollars. The futures version is long a broad commodity basket vs short the 30-year future.",
-      "thesis": "Commodities are turning up into a long end that has already repriced once but not for a second inflation leg. The inflation composite is +37 with core CPI and core PCE at the 100th percentile, and the Fed's funding rate is still rising. TLT is rolling over with the 30-year at 5.37% and a 7.15% mortgage behind it.",
-      "trigger": "10-year breakevens +7bp on the week with acceleration z=+0.99 and 5-year +6bp; DBC acceleration z=+1.52; gasoline +6.0% on the week (acc z=+1.20); corn +5.3%, wheat +5.6%, soybeans +6.1% on the month; SOFR +28bp on the month.",
-      "stop": "10-year breakevens back under 2.05 (below the 5-year's 2.13 anchor) or WTI losing 78 — a renewed commodity downdraft kills the trade.",
-      "target": "10% on the combined position, with the 30-year through 5.60%.",
-      "horizon": "7 weeks",
+      "expr": "Short XRT, long SPY, dollar-neutral.",
+      "thesis": "The consumer complex is the cleanest expression of a tightening front end and 7.15% mortgages. Retail is making new relative lows while the index accelerates, and nothing in the rates stack relieves it this quarter.",
+      "trigger": "TGT -4.6%, HD -1.4%, COST -1.0% and XRT -1.3% today; XRT/SPY -1.9% on the day, -7.8% on the month with acceleration z=-2.64; WMT -4.7% on the month.",
+      "stop": "XRT/SPY reclaiming its 200-day or the pair down 4% — a genuine holiday-spend upside surprise kills it.",
+      "target": "+7% on the pair as XRT/SPY heads back toward the lower decile of its range.",
+      "horizon": "6 weeks",
       "ids": [
-        "DBC",
-        "TLT",
-        "T10YIE",
-        "T5YIE",
-        "GASOLINE",
-        "WTI",
-        "SOYBEAN",
-        "DGS30",
-        "SOFR"
+        "XRT",
+        "XRT_SPY",
+        "TGT",
+        "HD",
+        "WMT",
+        "SPY"
       ],
       "legs": [
         {
-          "id": "DBC",
+          "id": "XRT",
+          "side": "short",
+          "weight": 1.0
+        },
+        {
+          "id": "SPY",
+          "side": "long",
+          "weight": 1.0
+        }
+      ],
+      "horizon_days": 45,
+      "stop_pct": -4.0,
+      "target_pct": 7.0
+    },
+    {
+      "dir": "PAIR",
+      "name": "Fade the chip squeeze, own comms",
+      "line": "Short SMH vs long XLC: squeeze vs trend",
+      "conviction": 2,
+      "expr": "Short SMH, long XLC, dollar-neutral.",
+      "thesis": "SOXX put on +19.7% in a month inside a -20.8% three-month drawdown and is still 9.3% below its 200-day; XLC is +15.6% on the month and 4.2% above its. One is a short-cover rally in Asia-levered hardware, the other is a re-rating of cash-generative platforms.",
+      "trigger": "KOSPI -2.2% and TAIEX -2.2% overnight, ASML -1.8%, AMD -1.5%, SMH -0.7% and SMH/SPY -1.3%; XLC +1.4% with acceleration z=+3.23, META +1.4%, GOOGL +2.7%.",
+      "stop": "SMH reclaiming its 200-day, or the pair down 6% — a fresh AI order cycle re-anchors semis.",
+      "target": "+8% on the pair over a month.",
+      "horizon": "4-5 weeks",
+      "ids": [
+        "SMH",
+        "SOXX",
+        "XLC",
+        "META",
+        "GOOGL",
+        "KS11",
+        "TWII"
+      ],
+      "legs": [
+        {
+          "id": "SMH",
+          "side": "short",
+          "weight": 1.0
+        },
+        {
+          "id": "XLC",
+          "side": "long",
+          "weight": 1.0
+        }
+      ],
+      "horizon_days": 32,
+      "stop_pct": -6.0,
+      "target_pct": 8.0
+    },
+    {
+      "dir": "PAIR",
+      "name": "Crude beta over gold",
+      "line": "Long OIH vs short GLD: reflation beats debasement",
+      "conviction": 2,
+      "expr": "Long OIH, short GLD, dollar-neutral.",
+      "thesis": "The commodity bid has shifted from stores of value to barrels. Oil services carry the highest operating leverage to a sustained $83 WTI and have already begun to re-rate; gold is in the 5th percentile of its 52-week range with real yields at 2.84%.",
+      "trigger": "WTI +9.0% and RBOB +8.3% on the week, oil/gold +13.2% on the week and turning up; OIH +9.2% on the week with acceleration z=+1.47; gold -0.9% today, -3.6% on the week, silver -1.8%.",
+      "stop": "WTI back below the low-70s equivalent (a renewed -5% week) or the pair down 7%.",
+      "target": "+12% as XLE's turning_up relative trend extends and gold stays capped.",
+      "horizon": "4-6 weeks",
+      "ids": [
+        "OIH",
+        "WTI",
+        "GASOLINE",
+        "GLD",
+        "GOLD",
+        "XLE",
+        "OIL_AU"
+      ],
+      "legs": [
+        {
+          "id": "OIH",
           "side": "long",
           "weight": 1.0
         },
+        {
+          "id": "GLD",
+          "side": "short",
+          "weight": 1.0
+        }
+      ],
+      "horizon_days": 35,
+      "stop_pct": -7.0,
+      "target_pct": 12.0
+    },
+    {
+      "dir": "SHORT",
+      "name": "Don't buy duration here",
+      "line": "Short TLT: breakevens turning up into a 100th-pctile bill",
+      "conviction": 2,
+      "expr": "Short TLT outright, or buy 2-3 month TLT puts ~5% OTM.",
+      "thesis": "The long end has no cushion. Term premium is rebuilding (30y 5.37%, 10y real 2.84% at the 91st percentile) while the inflation impulse is reaccelerating from crude and the Fed has zero room to ease with core PCE at the 100th percentile.",
+      "trigger": "10y +10bp and 30y +11bp on the week; 10-year breakeven acceleration z=+0.99 as crude ran +9.0%; 3-month bill 4.42% at the 100th percentile; TLT -2.5% on the week and rolling over with acceleration z=-0.53.",
+      "stop": "A credit event or payroll break — HY OAS through 400 or TLT up 3.5%.",
+      "target": "+5% on a short as the 30-year pushes through 5.50%.",
+      "horizon": "6 weeks",
+      "ids": [
+        "TLT",
+        "DGS30",
+        "DGS10",
+        "T10YIE",
+        "DFII10",
+        "DGS3MO",
+        "COREPCE"
+      ],
+      "legs": [
         {
           "id": "TLT",
           "side": "short",
           "weight": 1.0
         }
       ],
-      "horizon_days": 49,
-      "stop_pct": -7.0,
-      "target_pct": 10.0
+      "horizon_days": 45,
+      "stop_pct": -3.5,
+      "target_pct": 5.0
     },
     {
       "dir": "PAIR",
-      "name": "Fade the acceleration, cheaply",
-      "line": "Long SPLV vs short SPHB while SKEW rises into a vol crush",
+      "name": "Buy the cheapest insurance on the board",
+      "line": "Long SPLV vs short SPHB: beta is 2.9 z-scores stretched",
       "conviction": 2,
-      "expr": "Long SPLV, short SPHB, equal dollars; or buy Feb SPX 5% OTM put spreads financed by selling 10-delta calls — VIX at 17 makes the structure nearly free.",
-      "thesis": "The melt-up is being driven by the lowest-quality cohort at the exact moment realised vol is at its floor and tail demand is rising. High-beta/low-vol is +11.7% on the month (z=1.59, acceleration z=+2.59) and already tagged rolling over; breadth beneath it is deteriorating.",
-      "trigger": "SPX acceleration z=+2.73 and NDX +3.15 with both indices tagged rolling over; VIX -52.6% on the month to 17.0 and VIX/VIX3M at z=-3.12, while SKEW is 150.7 and accelerating (z=+1.49). RSP/SPY acceleration -1.97, IWM/SPY at the 25th percentile.",
-      "stop": "SPHB/SPLV making a new high with RSP/SPY acceleration turning positive — a broadening rally invalidates the fade.",
-      "target": "7% on the pair as high beta gives back a third of its 11.7% monthly gain.",
-      "horizon": "5 weeks",
+      "expr": "Long SPLV, short SPHB, dollar-neutral. Equivalent options expression: Feb SPY 5%-OTM put spreads funded by selling upside calls, given VIX/VIX3M at 0.855.",
+      "thesis": "High beta has gone parabolic relative to low vol while the breadth that should accompany a broad melt-up is collapsing. The convexity market already knows: cheap spot vol, steep skew, inverted-cheap term structure.",
+      "trigger": "SPHB/SPLV +21.1% on the month with z=+2.94 and acceleration z=+4.28; RSP/SPY acceleration z=-3.10; VIX +4.1% to 17.7 off a -50.7% month; SKEW 150.7 with acceleration z=+1.49.",
+      "stop": "Breadth repairs — RSP/SPY acceleration back positive, or the pair down 4%.",
+      "target": "+7% on the pair on any single week of beta de-grossing.",
+      "horizon": "4-5 weeks",
       "ids": [
         "SPHB_SPLV",
         "SPHB",
         "SPLV",
+        "RSP_SPY",
         "VIX",
         "VIXTS",
-        "SKEW",
-        "RSP_SPY",
-        "IWM_SPY",
-        "SPX",
-        "NDX"
+        "SKEW"
       ],
       "legs": [
         {
@@ -279,126 +334,38 @@
           "weight": 1.0
         }
       ],
-      "horizon_days": 35,
-      "stop_pct": -5.0,
+      "horizon_days": 32,
+      "stop_pct": -4.0,
       "target_pct": 7.0
     },
     {
-      "dir": "SHORT",
-      "name": "Crypto equity catch-down",
-      "line": "Short COIN and MSTR into the weekend bitcoin break",
-      "conviction": 2,
-      "expr": "Short COIN and MSTR in equal dollars, or buy January put spreads on both. Cover into any reclaim of 48k on bitcoin.",
-      "thesis": "Crypto equities are marked to Friday and bitcoin has since broken again. The underlying is -26.6% on the month at the 3rd percentile with the reverse repo drained and SOFR 4.18% — the funding that made these businesses work is gone, and MSTR carries the leverage.",
-      "trigger": "BTC -3.3% to 44,871 and ETH -3.9%/SOL -3.2% over the weekend, while COIN closed +0.9% and MSTR +0.6% on Friday. IBIT -27.0% on the month with z=-1.83.",
-      "stop": "Bitcoin back above 50,000 (a reclaim of the 1-month breakdown) or IBIT's monthly z turning positive.",
-      "target": "20% lower on the basket; MSTR toward the mid-40s.",
-      "horizon": "4 weeks",
-      "ids": [
-        "COIN",
-        "MSTR",
-        "BTC",
-        "ETH",
-        "SOL",
-        "IBIT",
-        "RRPONTSYD",
-        "SOFR"
-      ],
-      "legs": [
-        {
-          "id": "COIN",
-          "side": "short",
-          "weight": 1.0
-        },
-        {
-          "id": "MSTR",
-          "side": "short",
-          "weight": 1.0
-        }
-      ],
-      "horizon_days": 28,
-      "stop_pct": -14.0,
-      "target_pct": 20.0
-    },
-    {
       "dir": "LONG",
-      "name": "Peso turn, Mexico catch-up",
-      "line": "Long EWW, short USD/MXN as the stress point releases",
-      "conviction": 2,
-      "expr": "Long EWW with a short USD/MXN overlay (sell USD/MXN forward, half the EWW notional). The equity leg is the catch-up, the FX leg is the carry.",
-      "thesis": "USD/MXN at the 95th percentile and +4.5% on the month was yesterday's unresolved stress; today it broke lower. The local index has held up — MXX +9.6% on the quarter, turning up with 3-month relative strength +16.2% — while the dollar version EWW is -4.9% on the month at the 19th percentile. That gap is pure FX and it closes if the peso keeps mending.",
-      "trigger": "USD/MXN -0.8% to 19.951, the biggest single-day peso gain in the FX panel, alongside USD/KRW -0.6%, USD/CAD -0.4% and DXY -0.1% with the dollar composite at -62.",
-      "stop": "USD/MXN back above 20.30 (a new high above the month's +4.5% move) — then the EM dollar squeeze is still on.",
-      "target": "12% on the combined position as EWW closes its 6.6% gap to the 200-day.",
-      "horizon": "8 weeks",
+      "name": "Brazil on the FX release",
+      "line": "Long EWZ: BRL -4.5% on the month, acceleration z=-4.25",
+      "conviction": 1,
+      "expr": "Long EWZ outright.",
+      "thesis": "Brazil is the purest version of the dollar-release trade: local equities and a strengthening currency compounding together, from a 17th-percentile starting point and 13.4% below the 200-day.",
+      "trigger": "USD/BRL -4.5% on the month with acceleration z=-4.25 and -1.8% on the week; EWZ +1.5% today, +9.1% on the month with acceleration z=+3.44; Bovespa +1.4% with acceleration z=+2.54; CEW +0.3%.",
+      "stop": "USD/BRL back above 6.00 territory (a +5% move) or EWZ down 8%.",
+      "target": "+12%, toward the 200-day.",
+      "horizon": "6-8 weeks",
       "ids": [
-        "USDMXN",
-        "EWW",
-        "MXX",
-        "DXY",
-        "CEW",
-        "EEM_SPY",
+        "EWZ",
         "USDBRL",
-        "EWZ"
+        "BVSP",
+        "CEW",
+        "EEM"
       ],
       "legs": [
         {
-          "id": "EWW",
+          "id": "EWZ",
           "side": "long",
           "weight": 1.0
-        },
-        {
-          "id": "USDMXN",
-          "side": "short",
-          "weight": 0.5
         }
       ],
-      "horizon_days": 56,
+      "horizon_days": 50,
       "stop_pct": -8.0,
       "target_pct": 12.0
-    },
-    {
-      "dir": "PAIR",
-      "name": "Short the rate-broken complexes",
-      "line": "Short ITB and KRE vs long XLRE: 7.15% mortgage, 16bp curve",
-      "conviction": 1,
-      "expr": "Short ITB and KRE equal-weighted against a long in XLRE. This is the funding leg for the cyclical longs above.",
-      "thesis": "The two complexes most levered to the shape of the curve are still making new relative lows while the index accelerates. A 16bp 2s10s at the 3rd percentile kills bank NIM expansion, and a 7.15% mortgage with permits -8.2% kills the builder. XLRE, by contrast, is turning up with 3-month relative strength +9.6% and sits above its 200-day.",
-      "trigger": "KRE -13.2% on the month with KRE/SPY at the 0th percentile and acceleration -1.82; ITB -8.8% with acceleration z=-1.57; DHI -1.3% at the 0th percentile; mortgage 7.15% with acceleration z=+0.78; permits z=-1.45.",
-      "stop": "2s10s steepening through 40bp or the 30-year mortgage back under 6.80% — then both shorts become violent squeezes.",
-      "target": "10% on the pair over the quarter.",
-      "horizon": "9 weeks",
-      "ids": [
-        "ITB",
-        "KRE",
-        "XHB",
-        "DHI",
-        "XLRE",
-        "MORTGAGE30US",
-        "PERMIT",
-        "T10Y2Y",
-        "KRE_SPY"
-      ],
-      "legs": [
-        {
-          "id": "ITB",
-          "side": "short",
-          "weight": 0.5
-        },
-        {
-          "id": "KRE",
-          "side": "short",
-          "weight": 0.5
-        },
-        {
-          "id": "XLRE",
-          "side": "long",
-          "weight": 1.0
-        }
-      ],
-      "horizon_days": 63,
-      "stop_pct": -7.0,
-      "target_pct": 10.0
     }
   ],
   "asof": "2026-12-22"
